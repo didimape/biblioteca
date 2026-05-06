@@ -7,3 +7,49 @@
 [2026-05-06 12:40:41] - Prestado a Ana Garcia - El Hobbit - Fantasía
 [2026-05-06 12:41:23] - Prestado a Ana Garcia - El Hobbit - Fantasía
 [2026-05-06 12:46:11] - Prestado a Ana Garcia - El Hobbit - Fantasía
+[2026-05-06 17:53:49] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 17:56:42] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:01:41] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:01:41] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:01:41] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:05:25] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:05:25] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:05:25] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:06:45] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:06:45] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:06:45] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:07:05] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:07:05] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:07:05] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:08:20] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:08:20] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:08:20] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:08:41] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:08:41] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:08:41] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:11:11] - Prestado a <__main__.Usuario object at 0x000001DED8A0C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:11:11] - Prestado a <__main__.Usuario object at 0x000001DED8A0C920> - Harry Potter - Fantasía Mágica
+[2026-05-06 18:11:11] - Devuelto por <__main__.Usuario object at 0x000001DED8A0C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:11:37] - Prestado a <__main__.Usuario object at 0x000002A0AFA0C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:11:37] - Prestado a <__main__.Usuario object at 0x000002A0AFA0C920> - Harry Potter - Fantasía Mágica
+[2026-05-06 18:11:37] - Devuelto por <__main__.Usuario object at 0x000002A0AFA0C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:12:25] - Prestado a <__main__.Usuario object at 0x0000020E58E5C8C0> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:12:25] - Prestado a <__main__.Usuario object at 0x0000020E58E5C8C0> - Harry Potter - Fantasía Mágica
+[2026-05-06 18:12:25] - Devuelto por <__main__.Usuario object at 0x0000020E58E5C8C0> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:15:56] - Prestado a <__main__.Usuario object at 0x000002474E83C8F0> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:15:56] - Prestado a <__main__.Usuario object at 0x000002474E83C8F0> - Harry Potter - Fantasía Mágica
+[2026-05-06 18:15:56] - Devuelto por <__main__.Usuario object at 0x000002474E83C8F0> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:17:40] - Prestado a <__main__.Usuario object at 0x000001CCE944C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:17:40] - Prestado a <__main__.Usuario object at 0x000001CCE944C920> - Harry Potter - Fantasía Mágica
+[2026-05-06 18:17:40] - Devuelto por <__main__.Usuario object at 0x000001CCE944C920> - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:19:04] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:19:04] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:20:52] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:20:52] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:20:52] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:22:17] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:22:17] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:22:17] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:26:24] - Prestado a Ana García - El señor de los anillos - Fantasía Medieval
+[2026-05-06 18:26:24] - Prestado a Ana García - Harry Potter - Fantasía Mágica
+[2026-05-06 18:26:24] - Devuelto por Ana García - El señor de los anillos - Fantasía Medieval
